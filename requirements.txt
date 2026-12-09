@@ -1,0 +1,13 @@
+# Core
+openai>=1.50
+pydantic-settings>=2.4
+numpy>=1.26
+rank-bm25>=0.2.2
+# Agent flow and API (used in later lessons)
+langgraph>=0.2
+langsmith>=0.1
+fastapi>=0.110
+uvicorn>=0.30
+# Tests
+pytest>=8
+httpx>=0.27  # needed by FastAPI test client

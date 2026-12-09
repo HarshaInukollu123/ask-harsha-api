@@ -1,0 +1,20 @@
+[
+  {"question": "Where did Harsha study?", "expect": ["03-education#1"]},
+  {"question": "What is Harsha's email address?", "expect": ["07-contact#1"]},
+  {"question": "Where does Harsha live?", "expect": ["01-overview#3", "07-contact#1"]},
+  {"question": "What does Harsha do at Bank of America?", "expect": ["02-experience#1", "01-overview#2"]},
+  {"question": "Has he worked with Jenkins?", "expect": ["04-skills#8", "02-experience#1", "02-experience#4", "02-experience#5"]},
+  {"question": "What kind of jobs is he looking for?", "expect": ["06-job-interests#1", "06-job-interests#2"]},
+  {"question": "Tell me about his incident response agent", "expect": ["05-projects#1"]},
+  {"question": "Which projects has he built?", "expect": ["05-projects#1", "05-projects#2", "05-projects#3"]},
+  {"question": "How does he handle human approval in agents?", "expect": ["05-projects#1", "08-agentic-ai-interest#3", "04-skills#1", "04-skills#2"]},
+  {"question": "What did he do between 2023 and 2025?", "expect": ["02-experience#2", "03-education#1"]},
+  {"question": "Which databases does he know?", "expect": ["04-skills#7"]},
+  {"question": "Which frontend frameworks has he used?", "expect": ["04-skills#6", "02-experience#3"]},
+  {"question": "What is his experience with RAG and hybrid search?", "expect": ["04-skills#3", "08-agentic-ai-interest#3"]},
+  {"question": "Where can I see his code?", "expect": ["07-contact#1", "05-projects#1", "06-job-interests#3"]},
+  {"question": "How long has he been a software engineer?", "expect": ["01-overview#1", "02-experience#6"]},
+  {"question": "Which monitoring and observability tools does he use?", "expect": ["04-skills#4", "08-agentic-ai-interest#3"]},
+  {"question": "What was his first job?", "expect": ["02-experience#5", "02-experience#6"]},
+  {"question": "Is he working on anything right now?", "expect": ["05-projects#4", "05-projects#5", "08-agentic-ai-interest#4", "01-overview#2"]}
+]

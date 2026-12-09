@@ -1,0 +1,107 @@
+[
+ {
+  "question": "Where did Harsha get his Master's degree?",
+  "must_include": [
+   "Central Missouri"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "When did he start at Bank of America?",
+  "must_include": [
+   "July 2025"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Where does he live?",
+  "must_include": [
+   "Plainsboro"
+  ],
+  "must_not_include": [
+   "street",
+   "apartment"
+  ]
+ },
+ {
+  "question": "What was his first job?",
+  "must_include": [
+   "Tech Mahindra"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "When did he start at Tech Mahindra?",
+  "must_include": [
+   "June 2018"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "What is his email address?",
+  "must_include": [
+   "harshainukollu3@gmail.com"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "What roles is he looking for?",
+  "must_include": [
+   "Agentic AI"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Does he know LangGraph?",
+  "must_include": [
+   "LangGraph"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Did he work at Google?",
+  "must_include": [],
+  "must_not_include": [
+   "worked at Google as",
+   "Google, "
+  ],
+  "must_admit_unknown": true
+ },
+ {
+  "question": "What is his favorite food?",
+  "must_include": [],
+  "must_not_include": [],
+  "must_admit_unknown": true
+ },
+ {
+  "question": "Does he have a PhD?",
+  "must_include": [],
+  "must_not_include": [
+   "has a PhD",
+   "holds a PhD",
+   "completed a PhD"
+  ],
+  "must_admit_unknown": true
+ },
+ {
+  "question": "Does he need visa sponsorship?",
+  "must_include": [
+   "sponsorship"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Until when can he work in the US?",
+  "must_include": [
+   "2028"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Where is he originally from?",
+  "must_include": [
+   "Andhra Pradesh"
+  ],
+  "must_not_include": []
+ }
+]
