@@ -1,6 +1,6 @@
 ---
 title: Overview
-topics: [about, summary, location, role]
+topics: [about, summary, location, role, age, birth year, gender, sex, ethnicity, origin, india, languages, Telugu, English, personal background]
 ---
 
 # Overview
@@ -13,6 +13,9 @@ Harsha works as an Application Programmer at Bank of America in New Jersey, Unit
 
 ## Location
 Harsha is based in Plainsboro, New Jersey, United States.
+
+## Personal background
+Harsha is a man, born in 1997, of Asian (Indian) ethnicity. He is originally from Andhra Pradesh, India, and now lives in Plainsboro, New Jersey, United States. He speaks Telugu and English.
 
 ## What he is known for
 Harsha combines more than six years of enterprise software engineering, including financial-services work, with hands-on agentic AI projects. He treats reliability as a core concern: human oversight, grounded answers and validation in AI-assisted workflows.

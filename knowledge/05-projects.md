@@ -17,7 +17,7 @@ A production-aware AI support-ticket classifier. It takes a raw customer support
 An autonomous research and summarization agent built with LangChain and LangGraph. Repository: https://github.com/HarshaInukollu123/researcher-agent
 
 ## Ask Harsha (in progress)
-This chatbot: a RAG assistant that answers questions about Harsha's work and experience, built with LangGraph, hybrid retrieval and LangSmith tracing.
+This chatbot: a RAG assistant that answers questions about Harsha's work, skills, education and job interests from curated notes. A LangGraph flow classifies each question, retrieves with hybrid search (BM25 keyword search plus embeddings, merged with reciprocal rank fusion) and answers only from the retrieved notes. Guardrails refuse private topics and prompt-injection attempts, and a resume request returns a download button. Built with FastAPI and OpenAI, traced with LangSmith, and deployed on Render. Repository: https://github.com/HarshaInukollu123/ask-harsha-api
 
-## Finance Assistant Agent (in progress)
-A finance-focused agent project that Harsha is currently building.
+## Expense Assistant Agent (in progress)
+A LangGraph expense tracker that users chat with in plain language. It answers questions over a Postgres transactions database using tool calling and structured output, and covers streaming, middleware, persistence with checkpointers and stores, evaluations, observability and guardrails, plus an MCP server and a Chainlit chat UI. Repository: https://github.com/HarshaInukollu123/expense-agent

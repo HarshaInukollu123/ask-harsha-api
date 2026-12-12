@@ -1,6 +1,6 @@
 ---
 title: Job interests
-topics: [job interests, roles, career goals, hiring, open to work]
+topics: [job interests, roles, career goals, hiring, open to work, notice period, availability, start date, remote, relocation]
 ---
 
 # Job interests
@@ -13,3 +13,6 @@ He combines more than six years of enterprise software engineering with fintech 
 
 ## Where to see his work
 His completed agent projects are on GitHub at https://github.com/HarshaInukollu123 and his background is on LinkedIn at https://www.linkedin.com/in/harsha-inukollu-a0ab82156/
+
+## Availability and work location
+Harsha has a notice period of 15 days. He is open to remote work and to working anywhere in the United States, including relocating.

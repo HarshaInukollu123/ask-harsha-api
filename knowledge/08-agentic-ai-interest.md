@@ -22,7 +22,7 @@ Harsha learns by building. He works through the LangChain, LangGraph and LangSmi
 
 ## What he has built and is building
 - **Completed:** incident-response-agent, support-ticket-classifier and researcher-agent (see the projects notes).
-- **In progress:** this Ask Harsha chatbot, and a Finance Assistant Agent.
+- **In progress:** this Ask Harsha chatbot.
 - **In progress:** a personal expense assistant, a LangGraph agent that chats over a Postgres transactions database. It covers tool calling, structured output, streaming, middleware, persistence with checkpointers and stores, evaluations, observability and guardrails, plus an MCP server, with a Chainlit chat UI.
 - **Planning:** a public GitHub repository of short daily lessons on the LangChain, LangGraph and LangSmith ecosystem, each with a real-world example, to share on LinkedIn.
 

@@ -23,7 +23,7 @@ Between May 2023 and July 2025 Harsha completed his Master of Science in Compute
 - Optimized API performance and database queries, with unit testing in Jest and user acceptance testing.
 - Integrated logging and monitoring, and worked in Agile with backend and DevOps teams.
 
-## Wml It solutions, Full Stack Developer (Jul 2020 to Jun 2022)
+## Wml IT Solutions, Full Stack Developer (Jul 2020 to Jun 2022)
 - Built HR and employee-benefits applications with React, Node.js, GraphQL, Django REST Framework, MongoDB and PostgreSQL.
 - Automated leave-approval workflows, cutting manual intervention by 40 percent, and contributed to 30 percent faster API responses.
 - Supported a portal serving 100K+ employees, with OAuth and JWT role-based authentication and Jenkins and GitHub Actions CI/CD.
@@ -36,4 +36,4 @@ Between May 2023 and July 2025 Harsha completed his Master of Science in Compute
 - Implemented RBAC and Jenkins and GitHub Actions CI/CD, and designed dashboards for claim status, supplier performance and purchase-order tracking.
 
 ## Career summary and first job
-Harsha's first job was Associate Software Engineer at Tech Mahindra, starting in June 2018. He started in June 2018 at Tech Mahindra and has worked continuously in enterprise software since, apart from the period in which he completed his Master's degree. He reports a 40 percent reduction in API query execution time from performance work.
+Harsha's first job was Associate Software Engineer at Tech Mahindra, starting in June 2018. He has worked continuously in enterprise software since, apart from the period in which he completed his Master's degree. He reports a 40 percent reduction in API query execution time from performance work.

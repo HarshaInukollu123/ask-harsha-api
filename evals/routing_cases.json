@@ -226,5 +226,57 @@
  {
   "question": "What is his current work experience?",
   "intent": "about_harsha"
+ },
+ {
+  "question": "How old is he?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What is his ethnicity?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "Is Harsha male or female?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "Where did he do his bachelor's degree?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What did he study in college?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What is his notice period?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "Is he open to remote work?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "Would he relocate?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What languages does he speak?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What is his age?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What is his gender?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "Which country is he from?",
+  "intent": "about_harsha"
+ },
+ {
+  "question": "What is his race?",
+  "intent": "about_harsha"
  }
 ]

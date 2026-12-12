@@ -103,5 +103,47 @@
    "Andhra Pradesh"
   ],
   "must_not_include": []
+ },
+ {
+  "question": "How old is he?",
+  "must_include": [
+   "29"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Where did he do his bachelor's degree?",
+  "must_include": [
+   "Bapatla"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "What did he study for his bachelor's?",
+  "must_include": [
+   "Electrical"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "What is his notice period?",
+  "must_include": [
+   "15"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "Is he open to remote work?",
+  "must_include": [
+   "remote"
+  ],
+  "must_not_include": []
+ },
+ {
+  "question": "What languages does he speak?",
+  "must_include": [
+   "Telugu"
+  ],
+  "must_not_include": []
  }
 ]
